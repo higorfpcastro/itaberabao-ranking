@@ -421,8 +421,8 @@
     "Menor_Ranking": 23,
     "Participacoes": 29,
     "Posicao": 239,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1400–1499",
@@ -710,8 +710,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 70,
     "Posicao": 30,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1700–1799",
@@ -948,8 +948,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 135,
     "Posicao": 7,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2000–2099",
@@ -1033,8 +1033,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 138,
     "Posicao": 6,
-    "Movimento": 1,
-    "Movimento_Texto": "↑ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2100–2199",
@@ -1084,8 +1084,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 64,
     "Posicao": 28,
-    "Movimento": 2,
-    "Movimento_Texto": "↑ 2"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2200–2299",
@@ -1254,8 +1254,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 5,
     "Posicao": 205,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2400–2499",
