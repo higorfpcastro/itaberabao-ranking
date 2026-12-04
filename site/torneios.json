@@ -497,18 +497,18 @@
     "url": "https://lichess.org/tournament/C5YwWdan"
   },
   {
-    "id": "bqU2PCTi",
-    "name": "iTABERABÃO de Terça Arena",
-    "winner": "Luiz_GO",
-    "startsAt": "2025-12-17T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/bqU2PCTi"
-  },
-  {
     "id": "z90m07N9",
     "name": "iTABERABÃO de Terça Arena",
     "winner": "JPRICKARDOSALAZAR",
     "startsAt": "2025-12-17T00:30:00+00:00",
     "url": "https://lichess.org/tournament/z90m07N9"
+  },
+  {
+    "id": "bqU2PCTi",
+    "name": "iTABERABÃO de Terça Arena",
+    "winner": "Luiz_GO",
+    "startsAt": "2025-12-17T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/bqU2PCTi"
   },
   {
     "id": "vNe0lmys",
@@ -1477,18 +1477,18 @@
     "url": "https://lichess.org/tournament/vTCO8ZyQ"
   },
   {
-    "id": "PFGTRMMU",
-    "name": "ITABERABÃO Arena",
-    "winner": "Tanzinho",
-    "startsAt": "2026-06-25T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/PFGTRMMU"
-  },
-  {
     "id": "C11XYtgy",
     "name": "iTABERABÃO Arena",
     "winner": "estevaoluiz",
     "startsAt": "2026-06-25T00:30:00+00:00",
     "url": "https://lichess.org/tournament/C11XYtgy"
+  },
+  {
+    "id": "PFGTRMMU",
+    "name": "ITABERABÃO Arena",
+    "winner": "Tanzinho",
+    "startsAt": "2026-06-25T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/PFGTRMMU"
   },
   {
     "id": "sMKUux64",
@@ -2287,5 +2287,19 @@
     "winner": "rocato",
     "startsAt": "2026-12-02T00:30:00+00:00",
     "url": "https://lichess.org/tournament/z7iDq6Pn"
+  },
+  {
+    "id": "YiafEGor",
+    "name": "ITABERABÃO Arena",
+    "winner": "Mikhailtaldonordeste",
+    "startsAt": "2026-12-03T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/YiafEGor"
+  },
+  {
+    "id": "MxNeKAFD",
+    "name": "iTABERABÃO Arena",
+    "winner": "Ceara_mn",
+    "startsAt": "2026-12-04T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/MxNeKAFD"
   }
 ]
