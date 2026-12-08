@@ -875,18 +875,18 @@
     "url": "https://lichess.org/tournament/J1EYTz6r"
   },
   {
-    "id": "wupHfEGD",
-    "name": "iTABERABÃO SEXTOUU Arena",
-    "winner": "Cirov",
-    "startsAt": "2026-02-28T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/wupHfEGD"
-  },
-  {
     "id": "on0tmmbQ",
     "name": "iTABERABÃO SEXTOUU Arena",
     "winner": "Bauruzinho7",
     "startsAt": "2026-02-28T00:30:00+00:00",
     "url": "https://lichess.org/tournament/on0tmmbQ"
+  },
+  {
+    "id": "wupHfEGD",
+    "name": "iTABERABÃO SEXTOUU Arena",
+    "winner": "Cirov",
+    "startsAt": "2026-02-28T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/wupHfEGD"
   },
   {
     "id": "HMycucFj",
@@ -1120,18 +1120,18 @@
     "url": "https://lichess.org/tournament/RroUTiY2"
   },
   {
-    "id": "6fHE6D87",
-    "name": "iTABERABÃO Arena",
-    "winner": "motacta30",
-    "startsAt": "2026-04-17T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/6fHE6D87"
-  },
-  {
     "id": "2mpuZS7P",
     "name": "iTABERABÃO Arena",
     "winner": "wilsom7",
     "startsAt": "2026-04-17T00:30:00+00:00",
     "url": "https://lichess.org/tournament/2mpuZS7P"
+  },
+  {
+    "id": "6fHE6D87",
+    "name": "iTABERABÃO Arena",
+    "winner": "motacta30",
+    "startsAt": "2026-04-17T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/6fHE6D87"
   },
   {
     "id": "doCXrkFh",
@@ -2308,5 +2308,12 @@
     "winner": "Bauruzinho7",
     "startsAt": "2026-12-05T00:30:00+00:00",
     "url": "https://lichess.org/tournament/iMaW9wbh"
+  },
+  {
+    "id": "bdLq3Ugh",
+    "name": "ITABERABÃO Arena",
+    "winner": "renanreis",
+    "startsAt": "2026-12-08T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/bdLq3Ugh"
   }
 ]
