@@ -12,9 +12,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 20,
     "Participacoes": 42,
-    "Posicao": 322,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 323,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "900–999",
@@ -29,9 +29,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 20,
     "Participacoes": 26,
-    "Posicao": 458,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 459,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "900–999",
@@ -46,9 +46,9 @@
     "Maior_Pontuacao": 14,
     "Menor_Ranking": 7,
     "Participacoes": 1,
-    "Posicao": 470,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 471,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "900–999",
@@ -165,9 +165,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 25,
     "Participacoes": 10,
-    "Posicao": 423,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Posicao": 425,
+    "Movimento": -2,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Categoria": "1100–1199",
@@ -182,9 +182,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 28,
     "Participacoes": 24,
-    "Posicao": 442,
-    "Movimento": -3,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 443,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1100–1199",
@@ -199,9 +199,9 @@
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 26,
     "Participacoes": 8,
-    "Posicao": 446,
-    "Movimento": -3,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 447,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1100–1199",
@@ -285,8 +285,8 @@
     "Menor_Ranking": 27,
     "Participacoes": 5,
     "Posicao": 570,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1200–1299",
@@ -352,9 +352,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 15,
     "Participacoes": 28,
-    "Posicao": 317,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 318,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1300–1399",
@@ -369,7 +369,7 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 47,
     "Participacoes": 17,
-    "Posicao": 361,
+    "Posicao": 362,
     "Movimento": -1,
     "Movimento_Texto": "↓ 1"
   },
@@ -471,7 +471,7 @@
     "Maior_Pontuacao": 14,
     "Menor_Ranking": 9,
     "Participacoes": 4,
-    "Posicao": 367,
+    "Posicao": 368,
     "Movimento": -1,
     "Movimento_Texto": "↓ 1"
   },
@@ -488,9 +488,9 @@
     "Maior_Pontuacao": 9,
     "Menor_Ranking": 19,
     "Participacoes": 4,
-    "Posicao": 413,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Posicao": 415,
+    "Movimento": -2,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Categoria": "1500–1599",
@@ -556,9 +556,9 @@
     "Maior_Pontuacao": 15,
     "Menor_Ranking": 15,
     "Participacoes": 44,
-    "Posicao": 168,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 169,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1500–1599",
@@ -573,15 +573,15 @@
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 10,
     "Participacoes": 46,
-    "Posicao": 178,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 179,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1600–1699",
     "Nick": "ubiramesq",
-    "Pontos": 1179,
-    "Desempenho_Medio": 1663.0,
+    "Pontos": 1183,
+    "Desempenho_Medio": 1662.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
@@ -589,7 +589,7 @@
     "Pontos_por_Torneio": 5.0,
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 7,
-    "Participacoes": 218,
+    "Participacoes": 219,
     "Posicao": 29,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -658,15 +658,15 @@
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 9,
     "Participacoes": 55,
-    "Posicao": 172,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 173,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1700–1799",
     "Nick": "Aprendiz17",
-    "Pontos": 1779,
-    "Desempenho_Medio": 1711.0,
+    "Pontos": 1781,
+    "Desempenho_Medio": 1710.0,
     "podio_primeiro": 1,
     "podio_segundo": 0,
     "podio_terceiro": 0,
@@ -674,7 +674,7 @@
     "Pontos_por_Torneio": 5.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 327,
+    "Participacoes": 328,
     "Posicao": 14,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -716,16 +716,16 @@
   {
     "Categoria": "1700–1799",
     "Nick": "Pensativophb",
-    "Pontos": 971,
+    "Pontos": 977,
     "Desempenho_Medio": 1753.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 1,
-    "Rating_Medio": 1770.0,
+    "Rating_Medio": 1769.0,
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 27,
     "Menor_Ranking": 3,
-    "Participacoes": 142,
+    "Participacoes": 143,
     "Posicao": 37,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -744,8 +744,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 145,
     "Posicao": 41,
-    "Movimento": 1,
-    "Movimento_Texto": "↑ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1800–1899",
@@ -767,7 +767,7 @@
   {
     "Categoria": "1800–1899",
     "Nick": "detrez",
-    "Pontos": 1507,
+    "Pontos": 1520,
     "Desempenho_Medio": 1807.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
@@ -776,10 +776,10 @@
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 5,
-    "Participacoes": 178,
-    "Posicao": 17,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 179,
+    "Posicao": 18,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1800–1899",
@@ -794,14 +794,14 @@
     "Maior_Pontuacao": 32,
     "Menor_Ranking": 1,
     "Participacoes": 239,
-    "Posicao": 22,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 23,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1800–1899",
     "Nick": "CORRIEA",
-    "Pontos": 1298,
+    "Pontos": 1310,
     "Desempenho_Medio": 1851.0,
     "podio_primeiro": 0,
     "podio_segundo": 6,
@@ -810,7 +810,7 @@
     "Pontos_por_Torneio": 17.0,
     "Maior_Pontuacao": 37,
     "Menor_Ranking": 2,
-    "Participacoes": 75,
+    "Participacoes": 76,
     "Posicao": 27,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -835,7 +835,7 @@
   {
     "Categoria": "1900–1999",
     "Nick": "j_erry",
-    "Pontos": 4368,
+    "Pontos": 4387,
     "Desempenho_Medio": 1964.0,
     "podio_primeiro": 5,
     "podio_segundo": 12,
@@ -844,7 +844,7 @@
     "Pontos_por_Torneio": 15.0,
     "Maior_Pontuacao": 36,
     "Menor_Ranking": 1,
-    "Participacoes": 289,
+    "Participacoes": 290,
     "Posicao": 1,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -869,8 +869,8 @@
   {
     "Categoria": "1900–1999",
     "Nick": "estevaoluiz",
-    "Pontos": 2334,
-    "Desempenho_Medio": 1935.0,
+    "Pontos": 2344,
+    "Desempenho_Medio": 1934.0,
     "podio_primeiro": 1,
     "podio_segundo": 6,
     "podio_terceiro": 4,
@@ -878,7 +878,7 @@
     "Pontos_por_Torneio": 16.0,
     "Maior_Pontuacao": 33,
     "Menor_Ranking": 1,
-    "Participacoes": 145,
+    "Participacoes": 146,
     "Posicao": 8,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -954,16 +954,16 @@
   {
     "Categoria": "2000–2099",
     "Nick": "MequinhoCover",
-    "Pontos": 2313,
+    "Pontos": 2323,
     "Desempenho_Medio": 2036.0,
     "podio_primeiro": 5,
     "podio_segundo": 8,
     "podio_terceiro": 10,
-    "Rating_Medio": 2067.0,
+    "Rating_Medio": 2066.0,
     "Pontos_por_Torneio": 14.0,
     "Maior_Pontuacao": 40,
     "Menor_Ranking": 1,
-    "Participacoes": 167,
+    "Participacoes": 168,
     "Posicao": 9,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -1005,8 +1005,8 @@
   {
     "Categoria": "2100–2199",
     "Nick": "marcoskaparov",
-    "Pontos": 2473,
-    "Desempenho_Medio": 2152.0,
+    "Pontos": 2499,
+    "Desempenho_Medio": 2153.0,
     "podio_primeiro": 6,
     "podio_segundo": 10,
     "podio_terceiro": 10,
@@ -1014,7 +1014,7 @@
     "Pontos_por_Torneio": 17.0,
     "Maior_Pontuacao": 44,
     "Menor_Ranking": 1,
-    "Participacoes": 145,
+    "Participacoes": 146,
     "Posicao": 5,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -1039,16 +1039,16 @@
   {
     "Categoria": "2100–2199",
     "Nick": "Bauruzinho7",
-    "Pontos": 1820,
-    "Desempenho_Medio": 2142.0,
+    "Pontos": 1833,
+    "Desempenho_Medio": 2140.0,
     "podio_primeiro": 27,
     "podio_segundo": 6,
     "podio_terceiro": 11,
-    "Rating_Medio": 2124.0,
+    "Rating_Medio": 2123.0,
     "Pontos_por_Torneio": 28.0,
     "Maior_Pontuacao": 57,
     "Menor_Ranking": 1,
-    "Participacoes": 65,
+    "Participacoes": 66,
     "Posicao": 13,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -1270,7 +1270,7 @@
     "Maior_Pontuacao": 87,
     "Menor_Ranking": 1,
     "Participacoes": 25,
-    "Posicao": 21,
+    "Posicao": 22,
     "Movimento": -1,
     "Movimento_Texto": "↓ 1"
   },
@@ -1305,8 +1305,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 20,
     "Posicao": 42,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2400–2499",
@@ -1322,8 +1322,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 15,
     "Posicao": 57,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2400–2499",
@@ -1339,8 +1339,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 20,
     "Posicao": 78,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2500–2599",
@@ -1356,8 +1356,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 5,
     "Posicao": 188,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2600+",
@@ -1372,8 +1372,8 @@
     "Maior_Pontuacao": 19,
     "Menor_Ranking": 10,
     "Participacoes": 1,
-    "Posicao": 425,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Posicao": 427,
+    "Movimento": -2,
+    "Movimento_Texto": "↓ 2"
   }
 ]
