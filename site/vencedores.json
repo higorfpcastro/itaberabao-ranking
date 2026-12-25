@@ -19,16 +19,16 @@
   {
     "vencedores": "Bauruzinho7",
     "vitorias": 27,
-    "Pontos": 1912,
+    "Pontos": 1936,
     "Desempenho_Medio": 2142.0,
     "podio_primeiro": 27,
-    "podio_segundo": 7,
+    "podio_segundo": 8,
     "podio_terceiro": 11,
     "Rating_Medio": 2122.0,
     "Pontos_por_Torneio": 28.0,
     "Maior_Pontuacao": 57,
     "Menor_Ranking": 1,
-    "Participacoes": 69,
+    "Participacoes": 70,
     "Posicao": 12,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -183,8 +183,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 115,
     "Posicao": 18,
-    "Movimento": 2.0,
-    "Movimento_Texto": "↑ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "marcoskaparov",
@@ -274,7 +274,7 @@
   {
     "vencedores": "j_erry",
     "vitorias": 5,
-    "Pontos": 4442,
+    "Pontos": 4450,
     "Desempenho_Medio": 1962.0,
     "podio_primeiro": 5,
     "podio_segundo": 12,
@@ -283,7 +283,7 @@
     "Pontos_por_Torneio": 15.0,
     "Maior_Pontuacao": 36,
     "Menor_Ranking": 1,
-    "Participacoes": 294,
+    "Participacoes": 295,
     "Posicao": 1,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -325,7 +325,7 @@
   {
     "vencedores": "SAT_BATURITE_SAT",
     "vitorias": 4,
-    "Pontos": 2670,
+    "Pontos": 2672,
     "Desempenho_Medio": 1901.0,
     "podio_primeiro": 4,
     "podio_segundo": 4,
@@ -334,7 +334,7 @@
     "Pontos_por_Torneio": 13.0,
     "Maior_Pontuacao": 35,
     "Menor_Ranking": 1,
-    "Participacoes": 204,
+    "Participacoes": 205,
     "Posicao": 4,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -353,8 +353,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 116,
     "Posicao": 19,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "leobox",
@@ -387,8 +387,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 53,
     "Posicao": 67,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Ceara_mn",
@@ -489,8 +489,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 29,
     "Posicao": 66,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Renan_Ramos",
@@ -540,8 +540,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 12,
     "Posicao": 139,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "wilsom7",
@@ -608,22 +608,22 @@
     "Menor_Ranking": 1,
     "Participacoes": 36,
     "Posicao": 39,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "chicov",
     "vitorias": 2,
-    "Pontos": 793,
-    "Desempenho_Medio": 1982.0,
+    "Pontos": 816,
+    "Desempenho_Medio": 1981.0,
     "podio_primeiro": 2,
     "podio_segundo": 3,
-    "podio_terceiro": 4,
-    "Rating_Medio": 1990.0,
+    "podio_terceiro": 5,
+    "Rating_Medio": 1991.0,
     "Pontos_por_Torneio": 11.0,
     "Maior_Pontuacao": 38,
     "Menor_Ranking": 1,
-    "Participacoes": 70,
+    "Participacoes": 71,
     "Posicao": 48,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -665,19 +665,19 @@
   {
     "vencedores": "ig0r77",
     "vitorias": 2,
-    "Pontos": 642,
-    "Desempenho_Medio": 1971.0,
+    "Pontos": 662,
+    "Desempenho_Medio": 1972.0,
     "podio_primeiro": 2,
     "podio_segundo": 2,
     "podio_terceiro": 3,
-    "Rating_Medio": 1990.0,
+    "Rating_Medio": 1991.0,
     "Pontos_por_Torneio": 19.0,
     "Maior_Pontuacao": 44,
     "Menor_Ranking": 1,
-    "Participacoes": 34,
-    "Posicao": 65,
-    "Movimento": 2.0,
-    "Movimento_Texto": "↑ 2"
+    "Participacoes": 35,
+    "Posicao": 64,
+    "Movimento": 1.0,
+    "Movimento_Texto": "↑ 1"
   },
   {
     "vencedores": "Hyoukami",
@@ -727,8 +727,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 35,
     "Posicao": 97,
-    "Movimento": 9.0,
-    "Movimento_Texto": "↑ 9"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "jonatan-jaguaretama",
@@ -828,9 +828,9 @@
     "Maior_Pontuacao": 33,
     "Menor_Ranking": 1,
     "Participacoes": 2,
-    "Posicao": 283,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 284,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "estevaoluiz",
@@ -852,7 +852,7 @@
   {
     "vencedores": "Aprendiz17",
     "vitorias": 1,
-    "Pontos": 1803,
+    "Pontos": 1807,
     "Desempenho_Medio": 1710.0,
     "podio_primeiro": 1,
     "podio_segundo": 0,
@@ -861,7 +861,7 @@
     "Pontos_por_Torneio": 5.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 332,
+    "Participacoes": 333,
     "Posicao": 14,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -964,9 +964,9 @@
     "Maior_Pontuacao": 35,
     "Menor_Ranking": 1,
     "Participacoes": 74,
-    "Posicao": 64,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 65,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "JOAOCESAR063URUG",
@@ -1033,8 +1033,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 37,
     "Posicao": 98,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "jailtoncampos",
@@ -1050,8 +1050,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 34,
     "Posicao": 99,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "lucasmito",
@@ -1067,8 +1067,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 8,
     "Posicao": 106,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Canal_Chessveja",
@@ -1186,8 +1186,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 28,
     "Posicao": 143,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "padawarbr",
@@ -1220,8 +1220,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 13,
     "Posicao": 148,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "MauroAmaral",
@@ -1275,6 +1275,23 @@
     "Movimento_Texto": "—"
   },
   {
+    "vencedores": "Stormy-ChessWorld",
+    "vitorias": 1,
+    "Pontos": 158,
+    "Desempenho_Medio": 1920.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 0,
+    "podio_terceiro": 1,
+    "Rating_Medio": 1953.0,
+    "Pontos_por_Torneio": 11.0,
+    "Maior_Pontuacao": 29,
+    "Menor_Ranking": 1,
+    "Participacoes": 14,
+    "Posicao": 181,
+    "Movimento": 21.0,
+    "Movimento_Texto": "↑ 21"
+  },
+  {
     "vencedores": "Atila_90",
     "vitorias": 1,
     "Pontos": 154,
@@ -1287,9 +1304,9 @@
     "Maior_Pontuacao": 41,
     "Menor_Ranking": 1,
     "Participacoes": 7,
-    "Posicao": 181,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 182,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "PCalixto",
@@ -1304,9 +1321,9 @@
     "Maior_Pontuacao": 37,
     "Menor_Ranking": 1,
     "Participacoes": 15,
-    "Posicao": 184,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 185,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "JAIME_SONHO01",
@@ -1321,9 +1338,9 @@
     "Maior_Pontuacao": 53,
     "Menor_Ranking": 1,
     "Participacoes": 5,
-    "Posicao": 189,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 191,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "vencedores": "pedro-queijo",
@@ -1338,9 +1355,9 @@
     "Maior_Pontuacao": 30,
     "Menor_Ranking": 1,
     "Participacoes": 10,
-    "Posicao": 190,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 192,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "vencedores": "Nandomga",
@@ -1355,9 +1372,9 @@
     "Maior_Pontuacao": 38,
     "Menor_Ranking": 1,
     "Participacoes": 7,
-    "Posicao": 199,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 201,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "vencedores": "Shadecarlsen01",
@@ -1407,8 +1424,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 3,
     "Posicao": 246,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "WOLVERINE-YOUTUBE",
@@ -1424,8 +1441,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 4,
     "Posicao": 248,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Heisenborg777",
