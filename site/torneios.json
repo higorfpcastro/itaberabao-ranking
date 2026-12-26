@@ -875,18 +875,18 @@
     "url": "https://lichess.org/tournament/J1EYTz6r"
   },
   {
-    "id": "wupHfEGD",
-    "name": "iTABERABÃO SEXTOUU Arena",
-    "winner": "Cirov",
-    "startsAt": "2026-02-28T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/wupHfEGD"
-  },
-  {
     "id": "on0tmmbQ",
     "name": "iTABERABÃO SEXTOUU Arena",
     "winner": "Bauruzinho7",
     "startsAt": "2026-02-28T00:30:00+00:00",
     "url": "https://lichess.org/tournament/on0tmmbQ"
+  },
+  {
+    "id": "wupHfEGD",
+    "name": "iTABERABÃO SEXTOUU Arena",
+    "winner": "Cirov",
+    "startsAt": "2026-02-28T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/wupHfEGD"
   },
   {
     "id": "HMycucFj",
@@ -1204,18 +1204,18 @@
     "url": "https://lichess.org/tournament/Qr9WjbQR"
   },
   {
-    "id": "MYlcxGIA",
-    "name": "ITABERABÃO Arena",
-    "winner": "gaelpov",
-    "startsAt": "2026-05-02T00:30:00+00:00",
-    "url": "https://lichess.org/tournament/MYlcxGIA"
-  },
-  {
     "id": "MyuFiqUE",
     "name": "ITABERABÃO SEXTOUU Arena",
     "winner": "MauroAmaral",
     "startsAt": "2026-05-02T00:30:00+00:00",
     "url": "https://lichess.org/tournament/MyuFiqUE"
+  },
+  {
+    "id": "MYlcxGIA",
+    "name": "ITABERABÃO Arena",
+    "winner": "gaelpov",
+    "startsAt": "2026-05-02T00:30:00+00:00",
+    "url": "https://lichess.org/tournament/MYlcxGIA"
   },
   {
     "id": "CZZ40W50",
@@ -2406,5 +2406,12 @@
     "winner": "Stormy-ChessWorld",
     "startsAt": "2026-12-25T00:30:00+00:00",
     "url": "https://lichess.org/tournament/WPILL2oG"
+  },
+  {
+    "id": "zLBcJ9IK",
+    "name": "ITABERABÃO BLITZZZ NATALINO Arena",
+    "winner": "Cirov",
+    "startsAt": "2026-12-26T00:40:00+00:00",
+    "url": "https://lichess.org/tournament/zLBcJ9IK"
   }
 ]
