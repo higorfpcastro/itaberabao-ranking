@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T08:55:50.673395+00:00",
-  "duration_seconds": 100.62,
+  "updated_at": "2027-01-02T08:30:37.947637+00:00",
+  "duration_seconds": 103.32,
   "team": "itaberabao",
-  "tournaments": 348,
-  "players": 734,
-  "participations": 15458,
+  "tournaments": 349,
+  "players": 735,
+  "participations": 15489,
   "interval_start": "2025-09-09T00:30:00+00:00",
-  "interval_end": "2026-12-31T00:30:00+00:00",
+  "interval_end": "2027-01-02T00:30:00+00:00",
   "success": true
 }
